@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: python-app-1
+  description: Dispalys the time named python-app-1
+  annotations:
+    github.com/project-slug: MGI-CAP/python-app-1
+
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
